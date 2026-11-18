@@ -1,0 +1,99 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Wanhang95 Plugins",
+    "zh": "万航的 DSH 插件"
+  },
+  "description": {
+    "en": "Open-source DeepSeek Harness plugins by Wanhang95: VBA development tooling for Excel/WPS, a sidebar mascot, and upcoming browser/desktop automation.",
+    "zh": "万航开源的 DeepSeek Harness 插件索引：Excel/WPS 的 VBA 开发工具、侧边栏桌宠，以及即将推出的浏览器与桌面自动化插件。"
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": { "en": "Tools", "zh": "工具" }
+      },
+      "office": {
+        "title": { "en": "Office", "zh": "办公文档" }
+      },
+      "mascot": {
+        "title": { "en": "Mascots", "zh": "桌面宠物" }
+      },
+      "browser": {
+        "title": { "en": "Browser automation", "zh": "浏览器自动化" }
+      },
+      "desktop": {
+        "title": { "en": "Desktop automation", "zh": "桌面自动化" }
+      }
+    },
+    "labels": {
+      "open-source": {
+        "title": { "en": "Open source", "zh": "开源" }
+      },
+      "coming-soon": {
+        "title": { "en": "Coming soon", "zh": "即将发布" }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-vba-studio",
+      "title": {
+        "en": "VBA Studio",
+        "zh": "VBA 工作室"
+      },
+      "description": {
+        "en": "Develop and test VBA projects inside Excel/WPS workbooks: extract, inject, compile-verify, run macros and static-scan modules. Always visible = false, no leftover EXCEL.EXE/WPS.EXE.",
+        "zh": "在 Excel/WPS 工作簿里开发和测试 VBA 工程：提取、注入、编译校验、运行宏、静态扫描模块。全程无可见窗口，不残留 EXCEL.EXE/WPS.EXE 进程。"
+      },
+      "author": "Wanhang95",
+      "homepage": "https://gitee.com/hang2345/dsh-vba-studio",
+      "repository": {
+        "url": "https://gitee.com/hang2345/dsh-vba-studio"
+      },
+      "metadata": {
+        "category": "office",
+        "keywords": ["dsh", "dsh-plugin", "vba", "excel", "wps", "xlsm", "macro"],
+        "labels": ["open-source"]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1794922000,
+          "source": { "type": "npm" },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-sidebar-pet",
+      "title": {
+        "en": "Sidebar Pet: Big Fish",
+        "zh": "侧边栏桌宠：大肥鱼"
+      },
+      "description": {
+        "en": "A big fish that swims across the whole DSH UI, gets livelier as the agent works harder (RunCat style), and eats the fish food you drop. Poke it, drag it, spin it, feed it.",
+        "zh": "一条在 DSH 界面里自由游动的大肥鱼：随 agent 工作量加速（RunCat 风格），会吃你投的鱼食，能戳、能拖、能旋转、能投喂。"
+      },
+      "author": "Wanhang95",
+      "homepage": "https://gitee.com/hang2345/dsh-sidebar-pet",
+      "repository": {
+        "url": "https://gitee.com/hang2345/dsh-sidebar-pet"
+      },
+      "metadata": {
+        "category": "mascot",
+        "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "mascot", "pet"],
+        "labels": ["open-source"]
+      },
+      "versions": [
+        {
+          "version": "0.6.3",
+          "publishTimestamp": 1794931142,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.0" }
+        }
+      ]
+    }
+  ]
+}
