@@ -1,5 +1,8 @@
 # Wanhang95 Plugins — DSH Plugin Index
 
+GitHub: https://github.com/Wanhang95/dsh-plugin-index
+镜像: https://gitee.com/hang2345/dsh-plugin-index
+
 一个插件索引仓库：把万航（Wanhang95）开源的 DeepSeek Harness 插件汇总在 `plugin-index.json` 里，供 dsh 插件市场 / 目录站直接读取。
 
 A plugin index repo: collects the open-source DeepSeek Harness plugins by Wanhang95 in `plugin-index.json`, ready to be consumed by a dsh plugin marketplace or directory site.
