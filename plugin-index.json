@@ -5,33 +5,54 @@
     "zh": "万航的 DSH 插件"
   },
   "description": {
-    "en": "Open-source DeepSeek Harness plugins by Wanhang95: VBA development tooling for Excel/WPS, a sidebar mascot, and upcoming browser/desktop automation.",
-    "zh": "万航开源的 DeepSeek Harness 插件索引：Excel/WPS 的 VBA 开发工具、侧边栏桌宠，以及即将推出的浏览器与桌面自动化插件。"
+    "en": "Open-source DeepSeek Harness plugins by Wanhang95: VBA development tooling for Excel/WPS, a sidebar mascot, and browser automation.",
+    "zh": "万航开源的 DeepSeek Harness 插件索引：Excel/WPS 的 VBA 开发工具、侧边栏桌宠，以及浏览器自动化插件。"
   },
   "metadata": {
     "categories": {
       "tools": {
-        "title": { "en": "Tools", "zh": "工具" }
+        "title": {
+          "en": "Tools",
+          "zh": "工具"
+        }
       },
       "office": {
-        "title": { "en": "Office", "zh": "办公文档" }
+        "title": {
+          "en": "Office",
+          "zh": "办公文档"
+        }
       },
       "mascot": {
-        "title": { "en": "Mascots", "zh": "桌面宠物" }
+        "title": {
+          "en": "Mascots",
+          "zh": "桌面宠物"
+        }
       },
       "browser": {
-        "title": { "en": "Browser automation", "zh": "浏览器自动化" }
+        "title": {
+          "en": "Browser automation",
+          "zh": "浏览器自动化"
+        }
       },
       "desktop": {
-        "title": { "en": "Desktop automation", "zh": "桌面自动化" }
+        "title": {
+          "en": "Desktop automation",
+          "zh": "桌面自动化"
+        }
       }
     },
     "labels": {
       "open-source": {
-        "title": { "en": "Open source", "zh": "开源" }
+        "title": {
+          "en": "Open source",
+          "zh": "开源"
+        }
       },
       "coming-soon": {
-        "title": { "en": "Coming soon", "zh": "即将发布" }
+        "title": {
+          "en": "Coming soon",
+          "zh": "即将发布"
+        }
       }
     },
     "sortKeys": {}
@@ -54,15 +75,29 @@
       },
       "metadata": {
         "category": "office",
-        "keywords": ["dsh", "dsh-plugin", "vba", "excel", "wps", "xlsm", "macro"],
-        "labels": ["open-source"]
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "vba",
+          "excel",
+          "wps",
+          "xlsm",
+          "macro"
+        ],
+        "labels": [
+          "open-source"
+        ]
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1794922000,
-          "source": { "type": "npm" },
-          "engines": {}
+          "version": "0.1.1",
+          "publishTimestamp": 1794993081,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "node": ">=20"
+          }
         }
       ]
     },
@@ -83,15 +118,153 @@
       },
       "metadata": {
         "category": "mascot",
-        "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "mascot", "pet"],
-        "labels": ["open-source"]
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "mascot",
+          "pet"
+        ],
+        "labels": [
+          "open-source"
+        ]
       },
       "versions": [
         {
-          "version": "0.6.3",
-          "publishTimestamp": 1794931142,
-          "source": { "type": "npm" },
-          "engines": { "dsh": ">=0.2.0" }
+          "version": "0.8.1",
+          "publishTimestamp": 1795054181,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-edge-browser-control",
+      "title": {
+        "en": "Edge Browser Control",
+        "zh": "Edge 浏览器控制"
+      },
+      "description": {
+        "en": "Drive Microsoft Edge over CDP from DSH: launch headless or visible, tabs, snapshots, real input, extraction. No focus stealing in headless mode.",
+        "zh": "用 CDP 驱动 Microsoft Edge：无头或有窗启动、标签管理、页面快照、真实输入、内容提取。无头模式下不抢焦点。"
+      },
+      "author": "Wanhang95",
+      "homepage": "https://github.com/Wanhang95/dsh-browser-control",
+      "repository": {
+        "url": "git+https://github.com/Wanhang95/dsh-browser-control.git"
+      },
+      "metadata": {
+        "category": "browser",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "browser",
+          "edge",
+          "cdp",
+          "automation"
+        ],
+        "labels": [
+          "open-source"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1794993156,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "node": ">=20"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-360-browser-control",
+      "title": {
+        "en": "360 Browser Control",
+        "zh": "360 浏览器控制"
+      },
+      "description": {
+        "en": "Drive 360 secure browser over CDP from DSH: launch, tabs, snapshots, real input, extraction.",
+        "zh": "用 CDP 驱动 360 安全浏览器：启动、标签管理、页面快照、真实输入、内容提取。"
+      },
+      "author": "Wanhang95",
+      "homepage": "https://github.com/Wanhang95/dsh-browser-control",
+      "repository": {
+        "url": "git+https://github.com/Wanhang95/dsh-browser-control.git"
+      },
+      "metadata": {
+        "category": "browser",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "browser",
+          "360",
+          "cdp",
+          "automation"
+        ],
+        "labels": [
+          "open-source"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1794993286,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "node": ">=20"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-qq-browser-control",
+      "title": {
+        "en": "QQ Browser Control",
+        "zh": "QQ 浏览器控制"
+      },
+      "description": {
+        "en": "Drive QQ Browser over CDP from DSH, including its IE compatibility channel: launch, tabs, snapshots, real input, extraction.",
+        "zh": "用 CDP 驱动 QQ 浏览器（含 IE 兼容通道）：启动、标签管理、页面快照、真实输入、内容提取。"
+      },
+      "author": "Wanhang95",
+      "homepage": "https://github.com/Wanhang95/dsh-browser-control",
+      "repository": {
+        "url": "git+https://github.com/Wanhang95/dsh-browser-control.git"
+      },
+      "metadata": {
+        "category": "browser",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "browser",
+          "qq",
+          "cdp",
+          "automation"
+        ],
+        "labels": [
+          "open-source"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1794993234,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "node": ">=20"
+          }
         }
       ]
     }
